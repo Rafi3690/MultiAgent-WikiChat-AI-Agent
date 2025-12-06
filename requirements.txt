@@ -1,0 +1,15 @@
+wikipedia
+linkedin-api
+langdetect
+spacy
+deep_translator
+pandas
+python-dotenv
+langchain==0.3.27
+langchain-core==0.3.75
+langchain-community
+langchain-experimental
+langchain_deepseek
+langchain_huggingface
+sentence-transformers
+faiss-cpu
