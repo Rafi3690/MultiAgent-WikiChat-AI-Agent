@@ -1,8 +1,5 @@
 from linkedin_api import Linkedin
 
-
-api = Linkedin('maraficse341@gmail.com', '!123@# Vital information resources !!')
-
 def fetch_linkedin_jobs(user_question, chunk_size=500):
     """
     Fetch LinkedIn jobs based on user's question without using regex.
